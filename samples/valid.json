@@ -1,0 +1,30 @@
+[
+  {
+    "sku": "POT-001",
+    "name": "Terracotta Planter",
+    "price": 450,
+    "stock": 12,
+    "category": "pottery"
+  },
+  {
+    "sku": "TEX-002",
+    "name": "Handwoven Cotton Throw",
+    "price": 1200,
+    "stock": 8,
+    "category": "textile"
+  },
+  {
+    "sku": "WOD-003",
+    "name": "Carved Wooden Bowl",
+    "price": 899,
+    "stock": 5,
+    "category": "woodwork"
+  },
+  {
+    "sku": "MET-004",
+    "name": "Brass Candle Holder",
+    "price": 650,
+    "stock": 0,
+    "category": "metal"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "sku": "POT-001",
+    "name": "Terracotta Planter",
+    "price": 450,
+    "stock": 12,
+    "category": "pottery"
+  },
+  {
+    "sku": "TEX-002",
+    "name": "",
+    "price": "1200",
+    "stock": -2,
+    "category": "plastic"
+  },
+  {
+    "sku": "WOD-003",
+    "name": "Carved Wooden Bowl",
+    "price": 0,
+    "stock": 5,
+    "category": "woodwork"
+  }
+]
